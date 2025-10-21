@@ -1,0 +1,506 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+    --cor-primaria: #8E2424;
+    --cor-secundaria: #3A404E;
+    --cor-terciaria: #667085;
+    --cor-quartenaria: white;
+    --cor-ultima: #101828;
+}
+
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+.navbar {
+    display: flex;
+    height: 100px;
+    max-width: 100%;
+    justify-content: space-between;
+
+}
+
+.navbar img {
+    width: 27px;
+    height: 27px;
+}
+
+.logo {
+    font-family: "Inter", sans-serif;
+    display: flex;
+    align-items: center;
+    margin-left: 10%;
+    gap: 10px;
+
+}
+
+.logo h1 {
+    font-size: 1.5rem;
+    color: var(--cor-secundaria);
+    font-weight: 400;
+}
+
+.menu {
+    display: flex;
+    margin-right: 5%;
+    text-align: center;
+    padding: 40px;
+    gap: 40px;
+}
+
+.menu a {
+    font-family: "Inter", sans-serif;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: var(--cor-terciaria);
+}
+
+.botão {
+    display: flex;
+    margin-right: 10%;
+    text-align: center;
+
+}
+
+.botão a {
+    font-family: "Inter", sans-serif;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--cor-terciaria);
+    padding: 2.5rem;
+    text-align: center;
+
+}
+
+#botao {
+    display: flex;
+    margin-top: 12%;
+    align-items: center;
+    width: 5rem;
+    Height: 1.5rem;
+    border-radius: 0.5rem;
+    padding: 0.5rem 1.25rem;
+    background-color: var(--cor-primaria);
+    color: var(--cor-quartenaria);
+}
+
+#botao:hover {
+    opacity: 0.8;
+}
+
+.cabecalho {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 90px;
+    gap: 40px;
+}
+
+.cabecalho__Sobre {
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    color: var(--cor-primaria);
+    font-size: 1.5rem;
+    padding-top: 30px;
+}
+
+.cabecalho__titulo {
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    color: var(--cor-ultima);
+    font-size: 3rem;
+    padding-top: 30px;
+}
+
+.cabecalho__paragrafo {
+    display: flex;
+    width: 50%;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    color: var(--cor-terciaria);
+    font-size: 1.25rem;
+    padding-top: 36px;
+    text-align: center;
+    line-height: 30px;
+    padding: 0 14em;
+}
+
+.artigo {
+    display: flex;
+    justify-content: space-between;
+    padding: 0rem 2rem;
+    margin: 0 80px 96px 80px;
+    gap: 60px;
+}
+
+.artigo__numero h1 {
+    font-family: "Inter", sans-serif;
+    color: var(--cor-primaria);
+    font-size: 3.5rem;
+    font-weight: 600;
+    line-height: 72px;
+    width: 280px;
+}
+
+.artigo__numero h3 {
+    font-family: "Inter", sans-serif;
+    color: var(--cor-ultima);
+    font-size: 1rem;
+    font-weight: 500;
+    margin-bottom: 10px;
+    margin-top: 20px;
+}
+
+.artigo__numero p {
+    font-family: "Inter", sans-serif;
+    color: var(--cor-terciaria);
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.projeto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    gap: 15px;
+}
+
+.projeto h2 {
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+    background-color: #8E24240D;
+    color: var(--cor-primaria);
+    padding: 4px 12px 4px 12px;
+    border-radius: 20px;
+}
+
+.projeto h3 {
+    font-family: "Inter", sans-serif;
+    font-size: 2.25rem;
+    font-weight: 600;
+    color: var(--cor-ultima);
+}
+
+.projeto p {
+    font-family: "Inter", sans-serif;
+    font-size: 1.25rem;
+    font-weight: 400;
+    color: var(--cor-terciaria);
+}
+
+.projeto img {
+    margin-top: 60px;
+    width: 90%;
+    height: 500px;
+}
+
+.vagas {
+    width: 768px;
+    margin-top: 64px;
+    margin-left: 15%;
+    gap: 8px;
+}
+
+.titulo__vagas {
+    font-family: "Inter", sans-serif;
+    margin-bottom: 32px;
+    color: var(--cor-ultima);
+    font-weight: 500;
+    font-size: 1.25rem;
+    line-height: 30px;
+}
+
+.descricao__vaga {
+    font-family: "Inter", sans-serif;
+    padding: 24px;
+    margin-bottom: 24px;
+    border: solid 1px #EAECF0;
+    border-radius: 16px;
+}
+
+.profissao__vagas {
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--cor-ultima);
+    margin-bottom: 32px;
+}
+
+.horario__vagas {
+    display: inline-block;
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--cor-terciaria);
+    margin-right: 10px;
+}
+
+.salario__vagas {
+    display: inline-block;
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--cor-terciaria);
+}
+
+.colaboradores {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-left: 12%;
+    margin-top: 5%;
+    background-color: #C3191908;
+    width: 1280px;
+    height: 404px;
+    border-radius: 30px;
+}
+
+.colaboradores img {
+    width: 56px;
+    height: 56px;
+    border-radius: 30px;
+}
+
+.colaboradores__paragrafo {
+    display: flex;
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--cor-primaria);
+    margin-top: 5%;
+    margin-bottom: 20px;
+
+}
+
+.colaboradores h2 {
+    display: flex;
+    font-family: "Inter", sans-serif;
+    font-size: 2rem;
+    font-weight: 500;
+    color: var(--cor-ultima);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.colaboradores h3 {
+    display: flex;
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--cor-ultima);
+    margin-top: 1.25rem;
+}
+
+.colaboradores__paragrafo__paragrafo {
+    display: flex;
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--cor-terciaria);
+    margin-top: 20px;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #F9FAFB;
+    padding: 6rem 1rem;
+    gap: 1.5rem;
+    text-align: center;
+    margin-top: 5%;
+
+}
+
+footer h1 {
+    font-family: "Inter", sans-serif;
+    font-size: 2rem;
+    font-weight: 500;
+    color: var(--cor-ultima);
+}
+
+footer p {
+    font-family: "Inter", sans-serif;
+    font-size: 1.25rem;
+    font-weight: 400;
+    color: #667085;
+}
+
+footer form {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    gap: 8px;
+}
+
+footer input {
+    outline: none;
+    border: 1px solid #D0D5DD;
+    border-radius: 0.5rem;
+    padding-left: 1rem;
+    width: 20rem;
+    margin-right: 1rem;
+
+}
+
+footer a {
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    background-color: #8E2424;
+    color: var(--cor-quartenaria);
+    padding: 12px 20px 12px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+
+}
+
+footer h4 {
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    color: #98A2B3;
+    margin-top: 20px;
+}
+
+@media (max-width: 1200px) {
+
+    /* NAVBAR */
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+        gap: 1rem;
+        padding: 1rem 0;
+    }
+
+    .logo {
+        margin-left: 0;
+    }
+
+    .menu {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 0;
+        margin: 0;
+    }
+
+    .botão {
+        flex-direction: column;
+        margin: 0;
+        gap: 10px;
+    }
+
+    #botao {
+        margin: 0;
+        width: auto;
+        justify-content: center;
+    }
+
+    /* CABEÇALHO */
+    .cabecalho {
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .cabecalho__titulo {
+        font-size: 2rem;
+    }
+
+    .cabecalho__paragrafo {
+        width: 100%;
+        padding: 0;
+        font-size: 1rem;
+    }
+
+    /* ARTIGOS */
+    .artigo {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+        margin: 40px 0;
+        padding: 0 1rem;
+    }
+
+    .artigo__numero h1 {
+        font-size: 2.5rem;
+    }
+
+    .artigo__numero h3 {
+        font-size: 1.1rem;
+    }
+
+    /* PROJETO */
+    .projeto img {
+        width: 100%;
+        height: auto;
+    }
+
+    .projeto h3 {
+        font-size: 1.8rem;
+        text-align: center;
+    }
+
+    .projeto p {
+        font-size: 1rem;
+        text-align: center;
+    }
+
+    /* VAGAS */
+    .vagas {
+        width: 90%;
+        margin: 40px auto;
+    }
+
+    .descricao__vaga {
+        padding: 16px;
+    }
+
+    /* COLABORADORES */
+    .colaboradores {
+        width: 90%;
+        height: auto;
+        margin: 40px auto;
+        padding: 20px;
+    }
+
+    .colaboradores h2 {
+        font-size: 1.2rem;
+    }
+
+    .colaboradores img {
+        width: 60px;
+        height: 60px;
+    }
+
+    /* RODAPÉ */
+    footer form {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    footer input {
+        width: 80%;
+        margin: 0 0 10px 0;
+    }
+
+    footer a {
+        width: 60%;
+        text-align: center;
+    }
+
+    footer h1 {
+        font-size: 1.4rem;
+    }
+
+    footer p {
+        font-size: 1rem;
+    }
+}
